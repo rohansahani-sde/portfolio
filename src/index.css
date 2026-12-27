@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-page: #06252B;
+  --color-panel: #0C333A;
+  --color-line: #1F4C54;
+  --color-ink: #E8F4F2;
+  --color-muted: #9DBDBB;
+  --color-accent: #6FE3D2;
+}
+
+html {
+  scroll-behavior: smooth;
+}
