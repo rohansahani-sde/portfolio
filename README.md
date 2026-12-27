@@ -1,16 +1,42 @@
-# React + Vite
+# Rohan Sahani | Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio website, showing my projects, skills, education and achievements.
 
-Currently, two official plugins are available:
+**Live site:** add your Vercel link here
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Project showcase with a stacked card layout
+- Live LeetCode statistics through a serverless function
+- Scroll-based text animation
+- Certificate viewer and education timeline
+- Snowfall effect drawn on canvas
+- Responsive layout for desktop and mobile
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- Tailwind CSS
+- React Icons
+- Vercel (hosting and serverless functions)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+## Project Structure
+
+```text
+api/            Serverless function for LeetCode statistics
+public/         Resume, favicon and images
+src/
+  assets/       Images used by components
+  components/   Navbar, footer and shared parts
+  sections/     Page sections
+  App.jsx       Page layout
+```
+
+## Contact
+
+- Email: sahanirohan313@gmail.com
+- LinkedIn: [rohansahani](https://linkedin.com/in/rohansahani)
+- GitHub: [rohansahani-sde](https://github.com/rohansahani-sde)
